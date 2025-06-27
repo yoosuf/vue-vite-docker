@@ -3,7 +3,7 @@ services:
   app:
     build:
       context: .
-      dockerfile: Dockerfile
+      dockerfile: docker/Dockerfile
       target: ${BUILD_MODE:-dev}
     ports:
       - "3000:80"      # production
